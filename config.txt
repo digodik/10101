@@ -1,0 +1,5 @@
+# Комментарі не читаються #
+username=admin
+password=1234
+email=user@example.com
+# хехехехееххееххехехххех
